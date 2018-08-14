@@ -1,3 +1,4 @@
+<pre>
 <dependencies>
 <dependency> 
    <groupId>org.seleniumhq.selenium</groupId> 
@@ -24,3 +25,4 @@
 </dependency>
 
 </dependencies>
+</pre>
